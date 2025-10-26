@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Ticketera.Domain/1.0.0": {
+        "runtime": {
+          "Ticketera.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Ticketera.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

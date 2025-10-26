@@ -1,0 +1,11 @@
+C:\Users\angel\RiderProjects\Ticketera\Ticketera.Domain\bin\Debug\net9.0\Ticketera.Domain.deps.json
+C:\Users\angel\RiderProjects\Ticketera\Ticketera.Domain\bin\Debug\net9.0\Ticketera.Domain.dll
+C:\Users\angel\RiderProjects\Ticketera\Ticketera.Domain\bin\Debug\net9.0\Ticketera.Domain.pdb
+C:\Users\angel\RiderProjects\Ticketera\Ticketera.Domain\obj\Debug\net9.0\Ticketera.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\angel\RiderProjects\Ticketera\Ticketera.Domain\obj\Debug\net9.0\Ticketera.Domain.AssemblyInfoInputs.cache
+C:\Users\angel\RiderProjects\Ticketera\Ticketera.Domain\obj\Debug\net9.0\Ticketera.Domain.AssemblyInfo.cs
+C:\Users\angel\RiderProjects\Ticketera\Ticketera.Domain\obj\Debug\net9.0\Ticketera.Domain.csproj.CoreCompileInputs.cache
+C:\Users\angel\RiderProjects\Ticketera\Ticketera.Domain\obj\Debug\net9.0\Ticketera.Domain.dll
+C:\Users\angel\RiderProjects\Ticketera\Ticketera.Domain\obj\Debug\net9.0\refint\Ticketera.Domain.dll
+C:\Users\angel\RiderProjects\Ticketera\Ticketera.Domain\obj\Debug\net9.0\Ticketera.Domain.pdb
+C:\Users\angel\RiderProjects\Ticketera\Ticketera.Domain\obj\Debug\net9.0\ref\Ticketera.Domain.dll
